@@ -611,15 +611,15 @@ main {
   font-size: 12.5px;
 }
 
-/* News: Cardless clean timeline */
+/* News: Cardless clean timeline with hover glass wash */
 .news-list {
   display: flex;
   flex-direction: column;
-  gap: 6px;
-  margin: 0;
-  padding: 0 6px 0 0;
+  gap: 2px;
+  margin: -4px -22px 0;
+  padding: 4px 10px 10px;
   list-style: none;
-  max-height: 176px;
+  max-height: 200px;
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
@@ -644,9 +644,23 @@ main {
   grid-template-columns: 70px minmax(0, 1fr);
   align-items: baseline;
   gap: 12px;
-  padding: 3px 2px;
+  margin: 0;
+  padding: 6px 12px;
+  border-radius: 12px;
+  border: 1px solid transparent;
   font-size: 14.5px;
   line-height: 1.5;
+  transition: background 200ms ease, border-color 200ms ease, box-shadow 200ms ease, backdrop-filter 200ms ease;
+}
+
+.news-list li:hover {
+  background: var(--glass-bg-hover);
+  border-color: rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 6px 20px rgba(15, 23, 42, 0.045),
+    inset 0 1px 0 rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px) saturate(150%);
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
 }
 
 .date-tag {
@@ -856,22 +870,26 @@ main {
 }
 
 .service-list {
-  gap: 6px;
+  gap: 2px;
 }
 
 .service-list li {
   position: relative;
-  padding: 2px 0 2px 16px;
+  margin: 0 -14px;
+  padding: 7px 14px 7px 30px;
+  border-radius: 12px;
+  border: 1px solid transparent;
   color: var(--body);
   font-size: 14.5px;
   line-height: 1.55;
+  transition: background 200ms ease, border-color 200ms ease, box-shadow 200ms ease, backdrop-filter 200ms ease;
 }
 
 .service-list li::before {
   content: "";
   position: absolute;
   top: 50%;
-  left: 2px;
+  left: 16px;
   width: 4.5px;
   height: 4.5px;
   border-radius: 999px;
@@ -879,8 +897,18 @@ main {
   transform: translateY(-50%);
 }
 
+.service-list li:hover {
+  background: var(--glass-bg-hover);
+  border-color: rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 8px 22px rgba(15, 23, 42, 0.045),
+    inset 0 1px 0 rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px) saturate(150%);
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
+}
+
 .education-list {
-  gap: 12px;
+  gap: 4px;
 }
 
 .education-list li {
@@ -888,7 +916,21 @@ main {
   justify-content: space-between;
   align-items: center;
   gap: 18px;
-  padding: 3px 0;
+  margin: 0 -14px;
+  padding: 9px 14px;
+  border-radius: 16px;
+  border: 1px solid transparent;
+  transition: background 200ms ease, border-color 200ms ease, box-shadow 200ms ease, backdrop-filter 200ms ease;
+}
+
+.education-list li:hover {
+  background: var(--glass-bg-hover);
+  border-color: rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 10px 26px rgba(15, 23, 42, 0.045),
+    inset 0 1px 0 rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px) saturate(150%);
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
 }
 
 .org-row {
@@ -1083,9 +1125,25 @@ main {
     text-align: left;
   }
 
+  .news-list {
+    margin: -4px -8px 0;
+    padding: 4px 8px 6px;
+  }
+
   .news-list li {
     grid-template-columns: 72px minmax(0, 1fr);
     gap: 10px;
+    margin: 0;
+    padding: 6px 8px;
+  }
+
+  .service-list li {
+    margin: 0 -8px;
+    padding: 7px 10px 7px 24px;
+  }
+
+  .service-list li::before {
+    left: 10px;
   }
 
   .publication-row {
@@ -1108,6 +1166,8 @@ main {
     flex-direction: column;
     align-items: flex-start;
     gap: 4px;
+    margin: 0 -8px;
+    padding: 9px 10px;
   }
 
   .date-range {
