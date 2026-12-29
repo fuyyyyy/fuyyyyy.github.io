@@ -11,59 +11,76 @@
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <nav class="top-nav">
-      <div class="nav-inner">
+    <div class="ambient-bg" aria-hidden="true"></div>
+
+    <header class="nav-wrap">
+      <nav class="top-nav" data-scrolled="false" aria-label="Primary navigation">
         <a class="nav-name" href="#about">Yiyang Fang</a>
-        <div class="nav-links" aria-label="Primary navigation">
+        <div class="nav-links">
+          <span class="nav-indicator" aria-hidden="true"></span>
           <a href="#about">About</a>
           <a href="#news">News</a>
-          <a href="#research">Research</a>
           <a href="#publications">Publications</a>
+          <a href="#experience">Experience</a>
           <a href="#service">Service</a>
           <a href="#education">Education</a>
         </div>
-      </div>
-    </nav>
+        <button
+          type="button"
+          class="nav-mobile-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span class="status-label">About</span>
+          <svg class="status-chevron" viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M4.2 6.2 8 10l3.8-3.8" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </nav>
+    </header>
 
     <main>
-      <section id="about" class="section section-first">
+      <section id="about" class="section section-hero">
         <div class="container">
-          <div class="about-card">
+          <div class="hero-glass">
             <aside class="profile-column">
-              <img class="avatar" src="assets/profile-photo.jpg" alt="Yiyang Fang">
+              <div class="avatar-ring">
+                <img class="avatar" src="assets/profile-photo.jpg" alt="Yiyang Fang">
+              </div>
               <div class="social-links" aria-label="Social links">
-                <a class="email-link" href="mailto:yiyang.fang@connect.ust.hk" aria-label="Email" title="Email">
+                <a class="social-pill email-link" href="mailto:yiyang.fang@connect.ust.hk" aria-label="Email" title="Email">
                   <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M4.8 6h14.4c.99 0 1.8.81 1.8 1.8v8.4c0 .99-.81 1.8-1.8 1.8H4.8A1.8 1.8 0 0 1 3 16.2V7.8C3 6.81 3.81 6 4.8 6Zm.55 2 6.65 4.66L18.65 8H5.35Zm13.65 8V9.95l-6.48 4.54a.9.9 0 0 1-1.04 0L5 9.95V16h14Z"/>
                   </svg>
                 </a>
-                <a class="github-link" href="https://github.com/fuyyyyy" aria-label="GitHub" title="GitHub">
+                <a class="social-pill github-link" href="https://github.com/fuyyyyy" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener">
                   <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.75-.24.75-.53v-1.86c-3.06.67-3.7-1.32-3.7-1.32-.5-1.27-1.22-1.61-1.22-1.61-.99-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.67 2.57 1.19 3.19.91.1-.71.38-1.19.69-1.47-2.44-.28-5.01-1.22-5.01-5.43 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.91 0 0 .92-.3 3.02 1.12a10.45 10.45 0 0 1 5.5 0c2.1-1.42 3.02-1.12 3.02-1.12.6 1.51.22 2.63.11 2.91.7.77 1.13 1.75 1.13 2.95 0 4.22-2.57 5.15-5.02 5.42.39.34.74 1.01.74 2.04V22c0 .29.2.64.76.53A11.1 11.1 0 0 0 12 .9Z"/>
                   </svg>
                 </a>
-                <a href="https://scholar.google.com/citations?user=uXrnoUYAAAAJ" aria-label="Google Scholar" title="Google Scholar">
+                <a class="social-pill scholar-link" href="https://scholar.google.com/citations?user=uXrnoUYAAAAJ" aria-label="Google Scholar" title="Google Scholar" target="_blank" rel="noopener">
                   <i class="ai ai-google-scholar" aria-hidden="true"></i>
                 </a>
-                <a class="cv-link" href="assets/YiyangFang_CV.pdf" aria-label="CV" title="CV" target="_blank" rel="noopener">
+                <a class="social-pill cv-link" href="assets/YiyangFang_CV.pdf" aria-label="CV" title="Curriculum Vitae" target="_blank" rel="noopener">
                   CV
                 </a>
               </div>
             </aside>
 
             <div class="about-content">
-              <h1>Yiyang Fang (方羿阳)</h1>
+              <h1>Yiyang Fang <span class="name-cn">方羿阳</span></h1>
               <p class="position">
-                PhD · Department of Computer Science and Engineering, HKUST
+                Ph.D. Student · Department of Computer Science and Engineering, HKUST
               </p>
               <p>
-                I am a Ph.D. student in the Department of Computer Science and Engineering at the Hong Kong University of Science and Technology (HKUST), advised by Prof. <a href="https://mayrfung.github.io/">Yi R. (May) Fung</a>. I received my master's degree from the School of Computer Science at Wuhan University in 2026, under the supervision of Prof. <a href="https://marswhu.github.io/">Mang Ye</a>. I received my bachelor's degree from the School of Computer Science and Technology at Shandong University in 2024.
+                I am a Ph.D. student in the Department of Computer Science and Engineering at the Hong Kong University of Science and Technology (HKUST), advised by Prof. <a href="https://mayrfung.github.io/" target="_blank" rel="noopener">Yi R. (May) Fung</a>. I received my master's degree from the School of Computer Science at Wuhan University in 2026, under the supervision of Prof. <a href="https://marswhu.github.io/" target="_blank" rel="noopener">Mang Ye</a>. I received my bachelor's degree from the School of Computer Science and Technology at Shandong University in 2024.
               </p>
               <p>
                 My research mainly focuses on
-                <strong>World Models</strong>, 
-                <strong>Multimodal Emotion Recognition</strong> and
-                <strong>Multimodal Large Language Models</strong>.
+                <strong>World Models</strong>,
+                <strong>Agentic AI</strong>,
+                <strong>Multimodal Large Language Models</strong>, and
+                <strong>Emotion Understanding</strong>.
                 If you are interested in collaborating with me, feel free to contact me via email.
               </p>
             </div>
@@ -71,125 +88,116 @@
         </div>
       </section>
 
-      <section id="news" class="section">
+      <section id="news" class="section section-compact">
         <div class="container">
           <h2 class="section-title">News</h2>
-          <div class="simple-card">
-            <ul class="news-list">
-              <li><span>2026.12</span> One paper was accepted to AAAI 2027.</li>
-              <li><span>2026.07</span> Switch-Reasoner was available as a preprint on arXiv.</li>
-              <li><span>2026.06</span> Graduated from Wuhan University.</li>
-              <li><span>2026.05</span> One paper was accepted to ICML 2026.</li>
-              <li><span>2026.02</span> Two papers were accepted to CVPR 2026 and selected as Highlights.</li>
-              <li><span>2025.05</span> SEPM was accepted to ICML 2025 as a Spotlight paper.</li>
-              <li><span>2025.02</span> EMOE was accepted to CVPR 2025, see you in Nashville.</li>
-            </ul>
-          </div>
+          <ul class="news-list">
+            <li><span class="date-tag">2026.12</span><span class="news-text">Switch-Reasoner was accepted to ICLR 2027.</span></li>
+            <li><span class="date-tag">2026.12</span><span class="news-text">One paper was accepted to AAAI 2027.</span></li>
+            <li><span class="date-tag">2026.07</span><span class="news-text">Switch-Reasoner was available as a preprint on arXiv.</span></li>
+            <li><span class="date-tag">2026.06</span><span class="news-text">Graduated from Wuhan University.</span></li>
+            <li><span class="date-tag">2026.05</span><span class="news-text">One paper was accepted to ICML 2026.</span></li>
+            <li><span class="date-tag">2026.02</span><span class="news-text">Two papers were accepted to CVPR 2026 and selected as Highlights.</span></li>
+            <li><span class="date-tag">2025.05</span><span class="news-text">SEPM was accepted to ICML 2025 as a Spotlight paper.</span></li>
+            <li><span class="date-tag">2025.02</span><span class="news-text">EMOE was accepted to CVPR 2025, see you in Nashville.</span></li>
+          </ul>
         </div>
       </section>
 
-      <!-- <section id="research" class="section">
+      <section id="publications" class="section">
         <div class="container">
-          <h2 class="section-title">Research Interests</h2>
-          <div class="research-list">
-            <div class="research-item">
-              <h3>Multimodal Emotion Recognition</h3>
-              <p>Understanding emotional cues across visual, textual, and multimodal signals.</p>
-            </div>
-            <div class="research-item">
-              <h3>Multimodal Large Language Models</h3>
-              <p>Improving perception, reasoning, and adaptation in multimodal foundation models.</p>
-            </div>
+          <div class="section-head">
+            <h2 class="section-title">Publications <span class="title-note">Selected</span></h2>
+            <p class="publication-note">† equal contribution</p>
           </div>
-        </div>
-      </section> -->
-
-      <section id="publications" class="section section-muted">
-        <div class="container">
-          <h2 class="section-title">Publications <span class="title-note">(Selected)</span></h2>
-          <p class="publication-note">† equal contribution</p>
           <div class="publication-list">
-            <article class="publication-card">
-              <div class="publication-image">
-                <img src="assets/papers/switch-reasoner.png" alt="Switch-Reasoner thumbnail">
+            <article class="publication-row">
+              <div class="publication-thumb">
+                <img src="assets/papers/switch-reasoner.png" alt="Switch-Reasoner thumbnail" loading="lazy">
               </div>
               <div class="publication-body">
-                <div class="title-row">
-                  <h3>Switch-Reasoner: Learn When to Think in Multitask Mixtures via Reinforcement Learning</h3>
-                  <span class="venue-badge">Preprint</span>
-                </div>
-                <p><strong>Yiyang Fang</strong>, Pei Fu, Jinjie Li, Jian Liang, Wenke Huang, Ruijie Luo, Shaojie Zhang, Jian Luan, Yi R. Fung, Mang Ye</p>
-                <div class="paper-links">
-                  <a href="https://arxiv.org/abs/2607.08572">Preprint</a>
+                <h3>Switch-Reasoner: Learn When to Think in Multitask Mixtures via Reinforcement Learning</h3>
+                <p class="authors"><strong>Yiyang Fang</strong>, Pei Fu, Jinjie Li, Jian Liang, Wenke Huang, Ruijie Luo, Shaojie Zhang, Jian Luan, Yi R. Fung, Mang Ye</p>
+                <div class="pub-meta">
+                  <span class="pub-venue">ICLR 2027</span>
+                  <span class="meta-sep" aria-hidden="true">/</span>
+                  <div class="paper-links">
+                    <a href="https://arxiv.org/abs/2607.08572" target="_blank" rel="noopener">Paper</a>
+                    <a href="https://github.com/fuyyyyy/Switch-Reasoner" target="_blank" rel="noopener">Project Page</a>
+                  </div>
                 </div>
               </div>
             </article>
 
-            <article class="publication-card">
-              <div class="publication-image">
-                <img src="assets/papers/emo-r3.png" alt="EMO-R3 thumbnail">
+            <article class="publication-row">
+              <div class="publication-thumb">
+                <img src="assets/papers/emo-r3.png" alt="EMO-R3 thumbnail" loading="lazy">
               </div>
               <div class="publication-body">
-                <div class="title-row">
-                  <h3>EMO-R3: Reflective Reinforcement Learning for Emotional Reasoning in Multimodal Large Language Models</h3>
-                  <span class="venue-badge">CVPR26</span>
-                  <span class="venue-badge badge-soft">Highlight</span>
-                </div>
-                <p><strong>Yiyang Fang</strong>, Wenke Huang, Pei Fu, Yihao Yang, Kehua Su, Zhenbo Luo, Jian Luan, Mang Ye</p>
-                <div class="paper-links">
-                  <a href="https://arxiv.org/abs/2602.23802v1">Paper</a>
-                  <a href="https://github.com/SeerRay-Lab/emo-r3">Project Page</a>
+                <h3>EMO-R3: Reflective Reinforcement Learning for Emotional Reasoning in Multimodal Large Language Models</h3>
+                <p class="authors"><strong>Yiyang Fang</strong>, Wenke Huang, Pei Fu, Yihao Yang, Kehua Su, Zhenbo Luo, Jian Luan, Mang Ye</p>
+                <div class="pub-meta">
+                  <span class="pub-venue">CVPR 2026</span>
+                  <span class="pub-honor">Highlight</span>
+                  <span class="meta-sep" aria-hidden="true">/</span>
+                  <div class="paper-links">
+                    <a href="https://arxiv.org/abs/2602.23802v1" target="_blank" rel="noopener">Paper</a>
+                    <a href="https://github.com/SeerRay-Lab/emo-r3" target="_blank" rel="noopener">Project Page</a>
+                  </div>
                 </div>
               </div>
             </article>
 
-            <article class="publication-card">
-              <div class="publication-image">
-                <img src="assets/papers/sepm.png" alt="SEPM thumbnail">
+            <article class="publication-row">
+              <div class="publication-thumb">
+                <img src="assets/papers/sepm.png" alt="SEPM thumbnail" loading="lazy">
               </div>
               <div class="publication-body">
-                <div class="title-row">
-                  <h3>Catch Your Emotion: Sharpening Emotion Perception in Multimodal Large Language Models</h3>
-                  <span class="venue-badge">ICML25</span>
-                  <span class="venue-badge badge-soft">Spotlight</span>
-                </div>
-                <p><strong>Yiyang Fang</strong>, Jian Liang, Wenke Huang, He Li, Kehua Su, Mang Ye</p>
-                <div class="paper-links">
-                  <a href="https://proceedings.mlr.press/v267/fang25h.html">Paper</a>
-                  <a href="https://github.com/fuyyyyy/SEPM">Project Page</a>
+                <h3>Catch Your Emotion: Sharpening Emotion Perception in Multimodal Large Language Models</h3>
+                <p class="authors"><strong>Yiyang Fang</strong>, Jian Liang, Wenke Huang, He Li, Kehua Su, Mang Ye</p>
+                <div class="pub-meta">
+                  <span class="pub-venue">ICML 2025</span>
+                  <span class="pub-honor">Spotlight</span>
+                  <span class="meta-sep" aria-hidden="true">/</span>
+                  <div class="paper-links">
+                    <a href="https://proceedings.mlr.press/v267/fang25h.html" target="_blank" rel="noopener">Paper</a>
+                    <a href="https://github.com/fuyyyyy/SEPM" target="_blank" rel="noopener">Project Page</a>
+                  </div>
                 </div>
               </div>
             </article>
 
-            <article class="publication-card">
-              <div class="publication-image">
-                <img src="assets/papers/emoe.png" alt="EMOE thumbnail">
+            <article class="publication-row">
+              <div class="publication-thumb">
+                <img src="assets/papers/emoe.png" alt="EMOE thumbnail" loading="lazy">
               </div>
               <div class="publication-body">
-                <div class="title-row">
-                  <h3>EMOE: Modality-Specific Enhanced Dynamic Emotion Experts</h3>
-                  <span class="venue-badge">CVPR25</span>
-                </div>
-                <p><strong>Yiyang Fang</strong>, Wenke Huang, Guancheng Wan, Kehua Su, Mang Ye</p>
-                <div class="paper-links">
-                  <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Fang_EMOE_Modality-Specific_Enhanced_Dynamic_Emotion_Experts_CVPR_2025_paper.html">Paper</a>
-                  <a href="https://github.com/fuyyyyy/EMOE">Project Page</a>
+                <h3>EMOE: Modality-Specific Enhanced Dynamic Emotion Experts</h3>
+                <p class="authors"><strong>Yiyang Fang</strong>, Wenke Huang, Guancheng Wan, Kehua Su, Mang Ye</p>
+                <div class="pub-meta">
+                  <span class="pub-venue">CVPR 2025</span>
+                  <span class="meta-sep" aria-hidden="true">/</span>
+                  <div class="paper-links">
+                    <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Fang_EMOE_Modality-Specific_Enhanced_Dynamic_Emotion_Experts_CVPR_2025_paper.html" target="_blank" rel="noopener">Paper</a>
+                    <a href="https://github.com/fuyyyyy/EMOE" target="_blank" rel="noopener">Project Page</a>
+                  </div>
                 </div>
               </div>
             </article>
 
-            <article class="publication-card">
-              <div class="publication-image">
-                <img src="assets/papers/mllm-survey.png" alt="MLLM tuning thumbnail">
+            <article class="publication-row">
+              <div class="publication-thumb">
+                <img src="assets/papers/mllm-survey.png" alt="MLLM tuning thumbnail" loading="lazy">
               </div>
               <div class="publication-body">
-                <div class="title-row">
-                  <h3>Keeping Yourself is Important in Downstream Tuning Multimodal Large Language Model</h3>
-                  <span class="venue-badge">Preprint</span>
-                </div>
-                <p>Wenke Huang, Jian Liang, Xianda Guo, <strong>Yiyang Fang<sup>†</sup></strong>, Guancheng Wan, Xuankun Rong, Chi Wen, Zekun Shi, Qingyun Li, Didi Zhu, Yanbiao Ma, Ke Liang, Bin Yang, He Li, Jiawei Shao, Mang Ye, Bo Du</p>
-                <div class="paper-links">
-                  <a href="https://arxiv.org/abs/2503.04543">Preprint</a>
+                <h3>Keeping Yourself is Important in Downstream Tuning Multimodal Large Language Model</h3>
+                <p class="authors">Wenke Huang, Jian Liang, Xianda Guo, <strong>Yiyang Fang<sup>†</sup></strong>, Guancheng Wan, Xuankun Rong, Chi Wen, Zekun Shi, Qingyun Li, Didi Zhu, Yanbiao Ma, Ke Liang, Bin Yang, He Li, Jiawei Shao, Mang Ye, Bo Du</p>
+                <div class="pub-meta">
+                  <span class="pub-venue pub-venue-muted">Preprint</span>
+                  <span class="meta-sep" aria-hidden="true">/</span>
+                  <div class="paper-links">
+                    <a href="https://arxiv.org/abs/2503.04543" target="_blank" rel="noopener">arXiv</a>
+                  </div>
                 </div>
               </div>
             </article>
@@ -197,50 +205,87 @@
         </div>
       </section>
 
-      <section id="service" class="section section-muted">
+      <section id="experience" class="section section-compact">
+        <div class="container">
+          <h2 class="section-title">Experience</h2>
+          <ul class="education-list">
+            <li>
+              <div class="org-row">
+                <img class="org-logo org-logo-square" src="assets/logos/tencent.png" alt="Tencent logo" loading="lazy">
+                <div class="edu-main">
+                  <strong>Tencent</strong>
+                  <p>Research Intern (<span class="org-honor">Project UP</span>), ARC Lab · World Models</p>
+                </div>
+              </div>
+              <span class="date-range">2026.12 – Present</span>
+            </li>
+            <li>
+              <div class="org-row">
+                <img class="org-logo org-logo-square" src="assets/logos/xiaomi.svg" alt="Xiaomi logo" loading="lazy">
+                <div class="edu-main">
+                  <strong>Xiaomi</strong>
+                  <p>Research Intern · Multimodal Large Language Models, Reinforcement Learning</p>
+                </div>
+              </div>
+              <span class="date-range">2025.09 – 2026.06</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="service" class="section section-compact">
         <div class="container">
           <h2 class="section-title">Academic Service</h2>
-          <div class="simple-card">
-            <ul class="service-list">
-              <li>
-                Reviewer for CVPR 2026, NeurIPS 2026, ECCV 2026 and AAAI 2027.
-              </li>
-              <li>
-                Reviewer for IEEE TIP and IEEE TIFS.
-              </li>
-            </ul>
-          </div>
+          <ul class="service-list">
+            <li>Reviewer for CVPR 2026, NeurIPS 2026, ECCV 2026, AAAI 2027, and ICLR 2027.</li>
+            <li>Reviewer for IEEE TIP and IEEE TIFS.</li>
+          </ul>
         </div>
       </section>
 
-      <section id="education" class="section section-muted">
+      <section id="education" class="section section-compact">
         <div class="container">
           <h2 class="section-title">Education</h2>
-          <div class="simple-card">
-            <ul class="education-list">
-              <li>
-                <div>
+          <ul class="education-list">
+            <li>
+              <div class="org-row">
+                <img class="org-logo" src="assets/logos/hkust.svg" alt="HKUST logo" loading="lazy">
+                <div class="edu-main">
+                  <strong>The Hong Kong University of Science and Technology</strong>
+                  <p>Ph.D. Student, Department of Computer Science and Engineering</p>
+                </div>
+              </div>
+              <span class="date-range">2026.09 – Present</span>
+            </li>
+            <li>
+              <div class="org-row">
+                <img class="org-logo" src="assets/logos/whu.png" alt="Wuhan University logo" loading="lazy">
+                <div class="edu-main">
                   <strong>Wuhan University</strong>
                   <p>Master Student, School of Computer Science</p>
                 </div>
-                <span>2024.09 - 2026.06</span>
-              </li>
-              <li>
-                <div>
+              </div>
+              <span class="date-range">2024.09 – 2026.06</span>
+            </li>
+            <li>
+              <div class="org-row">
+                <img class="org-logo" src="assets/logos/sdu.svg" alt="Shandong University logo" loading="lazy">
+                <div class="edu-main">
                   <strong>Shandong University</strong>
                   <p>Bachelor, School of Computer Science and Technology</p>
                 </div>
-                <span>2020.09 - 2024.06</span>
-              </li>
-            </ul>
-          </div>
+              </div>
+              <span class="date-range">2020.09 – 2024.06</span>
+            </li>
+          </ul>
         </div>
       </section>
-
     </main>
 
     <footer class="site-footer">
-      <p>Last updated at 2026.12.05 · Thanks for coming!</p>
+      <div class="container">
+        <p>Last updated 2026.12.29 · Thanks for visiting.</p>
+      </div>
     </footer>
 
     <script src="script.js"></script>
